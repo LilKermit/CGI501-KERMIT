@@ -1,2 +1,2 @@
 # CGI501-KERMIT
-Test for CGI
+Test text
